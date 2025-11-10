@@ -4,6 +4,7 @@ Here is the Product Backlog:
 
 
 * Create Book class **(done - Dylan Barry, added EBook and Library classes, Library has hard-coded book list to search/checkout/return from)**
+* Create a main menu to access and navigate all of the forms mentioned below. Don't forget to add an exit button in each form to access the main menu again!
 * Create a checkout form - This displays books from the hard-coded Library book list and allows you to select one using a comboBox and set isCheckedOut to true using checkOut() in the book class - **Noone doing**
 * Create a return form - This displays books from the hard-coded Library book list abd allows you to select one using a comboBox and set isCheckedOut to false using its method of return() in the book class - **Noone doing**
 * Create a search form - This gives you a text-box, when you type in text, it automatically refreshes the textbox to show matching book names in the hard-coded Library list. - **Noone doing**
