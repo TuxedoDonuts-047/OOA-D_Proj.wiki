@@ -13,4 +13,11 @@ Here is the Product Backlog:
 
 ***
 
+Sprint 1 -
+
+10/11/2025: (Donnacba O Donoghue)
+Dylan is working on the forms and book class.
+Rob is working on uml diagrams.
+Donnacha is doing pull requests and document analysis.
+
 Prototype to be done in Visual Studio Windows Forms (Using Visual Studio 2022)
