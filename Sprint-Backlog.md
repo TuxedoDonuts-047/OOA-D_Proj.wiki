@@ -1,7 +1,14 @@
 Here is the Product Backlog:
 
+***
+
+
 * Create Book class **(done - Dylan Barry, added EBook and Library classes, Library has hard-coded book list to search/checkout/return from)**
-* Create createBook/removeBook form using a createBook/removeBook method from Book class - **Noone doing**
-* Create findBook form using a findBook method from Book class - **Noone doing**
+* Create a checkout form - This displays books from the hard-coded Library book list and allows you to select one using a comboBox and set isCheckedOut to true using checkOut() in the book class - **Noone doing**
+* Create a return form - This displays books from the hard-coded Library book list abd allows you to select one using a comboBox and set isCheckedOut to false using its method of return() in the book class - **Noone doing**
+* Create a search form - This gives you a text-box, when you type in text, it automatically refreshes the textbox to show matching book names in the hard-coded Library list. - **Noone doing**
+* Create a form to add books to the database - This has a number of textboxes which calls the Book() constructor, adding a new Book() instance to the Library list that's hard coded. - **Noone doing**
+
+***
 
 Prototype to be done in Visual Studio Windows Forms (Using Visual Studio 2022)
