@@ -21,3 +21,12 @@ Rob is working on uml diagrams.
 Donnacha is doing pull requests and document analysis.
 
 Prototype to be done in Visual Studio Windows Forms (Using Visual Studio 2022)
+
+***
+
+Sprint 2 - 
+
+12/11, 2025: (Written by Donnacha O Donoghue)
+Rob is working on diagrams
+Calvin is working on addBook and RemoveBook (Debate over hard/soft delete).
+
