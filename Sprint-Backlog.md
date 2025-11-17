@@ -43,4 +43,14 @@ Color gradient considered - 'Tardis blue (medium blue) to Tardis green (medium g
 
 Consider a librarian login - encapsulation.
 
+*****
 
+Sprint 2 -
+
+17/11 - 24/11, 2025: (Written by Dylan Barry)
+Dylan is working on 3 forms
+Rob is working on 3 forms
+Calvin is working on 2 forms
+Donnacha is creating the UML diagrams
+
+Prototype to be done in Visual Studio Windows Forms (Using Visual Studio 2022)
