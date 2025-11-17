@@ -50,9 +50,9 @@ Sprint 2 -
 17/11 - 24/11, 2025: (Written by Dylan Barry)
 *Working on forms means adding functionality
 
-Dylan is working on 3 forms - Add Book, Checkout Book, Edit Book
-Rob is working on 3 forms - Main Menu, Analysis Book, Search book 
-Calvin is working on 2 forms - New Customer, Edit Customer.
-Donnacha is creating the UML diagrams, and working on 1 form Return Book.
+* Dylan is working on 3 forms - Add Book, Checkout Book, Edit Book
+* Rob is working on 3 forms - Main Menu, Analysis Book, Search book 
+* Calvin is working on 2 forms - New Customer, Edit Customer.
+* Donnacha is creating the UML diagrams, and working on 1 form Return Book.
 
 Prototype to be done in Visual Studio Windows Forms (Using Visual Studio 2022)
