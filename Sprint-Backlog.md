@@ -1,7 +1,7 @@
 Here is the Product Backlog:
 
 ***
-
+Prototype to be done in Visual Studio Windows Forms (Using Visual Studio 2022)
 
 * Create Book class **(done - Dylan Barry, added EBook and Library classes, Library has hard-coded book list to search/checkout/return from)**
 * Create a main menu to access and navigate all of the forms mentioned below. Don't forget to add an exit button in each form to access the main menu again! - **Dylan Barry is doing**
@@ -55,4 +55,14 @@ Sprint 2 -
 * Calvin is working on 2 forms - New Customer, Edit Customer.
 * Donnacha is creating the UML diagrams, and working on 1 form Return Book.
 
-Prototype to be done in Visual Studio Windows Forms (Using Visual Studio 2022)
+*****
+
+Sprint 3 - (Final Sprint)
+24/11 - 30/11, 2025: (Written by Dylan Barry)
+Prototype 90% finished, focus on documentation + finishing
+If you are finished your work on project, simply write just 200 words in Team Reflection document under name heading and do individual reflection document.
+
+* Dylan will do Design Critique report, and will create and link Team Reflection document to rest of team in group chat/email, aswell as doing Individual Reflection document for final submission
+* Rob will finish forms from Sprint 2, is adding something short under name heading (E.g. Rob) to Team Reflection document and doing Individual Reflection document
+* Calvin will finish forms from Sprint 2, is adding something short under name heading (E.g. Calvin) to Team Reflection document and doing Individual Reflection document
+* Donnacha is working on finishing the UML diagrams and Return Book. Once finished add something short under name heading (E.g Donnacha) to Team Reflection word document, and do Individual reflection to submit on Canvas
