@@ -66,3 +66,11 @@ If you are finished your work on project, simply write just 200 words in Team Re
 * Rob will finish forms from Sprint 2, is adding something short under name heading (E.g. Rob) to Team Reflection document and doing Individual Reflection document
 * Calvin will finish forms from Sprint 2, is adding something short under name heading (E.g. Calvin) to Team Reflection document and doing Individual Reflection document
 * Donnacha is working on finishing the UML diagrams and Return Book. Once finished add something short under name heading (E.g Donnacha) to Team Reflection word document, and do Individual reflection to submit on Canvas
+
+Final Work - Revision
+8/12 - 12/12, 2025: (Written by Robert Smyth)
+Prototype 100% finished, focus is on design critique, individual and team reflections and bug fixing
+
+* Revise forms worked on
+* Ensure reflections done and design critique include your work and issues adhere to SOLID
+* Double check all require forms and documentation is on githubs
