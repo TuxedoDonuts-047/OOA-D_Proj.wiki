@@ -17,7 +17,7 @@ Sprint 1 -
 
 03/11 - 10/11, 2025: (Written by Donnacha O Donoghue)
 Dylan is working on the forms and book class.
-Rob is working on uml diagrams & creating basic form structure in Visual Studio (e.g. create book, remove book, update book, search ).
+Rob is working on creating basic form structure in Visual Studio (e.g. create book, remove book, update book, search ).
 Donnacha is doing pull requests and document analysis.
 Calvin is working on add books and remove books code files.
 
